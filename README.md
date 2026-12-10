@@ -37,7 +37,7 @@ Because only block properties are modified, the mod is:
 
 ## Compatibility
 
-- **Minecraft:** 26.3 (on Forge 66.1.9; see earlier releases for 1.21.1, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2)
+- **Minecraft:** 26.3 (on Forge 66.1.11; see earlier releases for 1.21.1, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2)
 - **Mod loader:** Forge (this repo is Forge-only; NeoForge and other loaders live in separate repos)
 
 ## Building from source
